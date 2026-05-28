@@ -1,0 +1,21 @@
+# Football Legend Prediction with GNNs
+# Install with: pip install -r requirements.txt
+
+# Data scraping
+soccerdata>=0.4.0
+
+# Deep learning
+torch>=2.0.0
+torch-geometric>=2.3.0
+
+# Data processing
+pandas>=1.5.0
+numpy>=1.23.0
+
+# Machine learning & metrics
+scikit-learn>=1.2.0
+
+# Visualisation
+matplotlib>=3.7.0
+seaborn>=0.12.0
+networkx>=3.0
