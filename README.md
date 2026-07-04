@@ -4,7 +4,7 @@
 
 This project predicts whether a professional footballer will ever be nominated for the **Ballon d'Or** by combining individual career statistics with a **weighted teammate network** built from 16 seasons of Premier League and La Liga data (2008–2024).
 
-Built for the *Large Scale Data Science 2025/26* course — Assignment Example 4: *Build your own graph dataset from APIs and train a GNN on it.*
+Built for *Data Science Methods for Large Scale Graphs* — a course in the Master's in Data Science program at Johns Hopkins University.
 
 ---
 
@@ -80,9 +80,11 @@ The 3 missed legends all have clear reasons:
 ## Repo Structure
 
 ```
-football_gnn.ipynb   ← Main notebook (runs end-to-end)
+football_gnn.ipynb        ← Main notebook (runs end-to-end)
 README.md
 requirements.txt
+docs/
+└── football_gnn_presentation.pptx
 ```
 
 ---
@@ -91,8 +93,8 @@ requirements.txt
 
 **1. Clone the repo**
 ```bash
-git clone https://github.com/<your-username>/football-gnn.git
-cd football-gnn
+git clone https://github.com/arulpanditaa/football-legend-gnn.git
+cd football-legend-gnn
 ```
 
 **2. Install dependencies**
@@ -142,7 +144,8 @@ See `requirements.txt`. Core dependencies:
 ---
 
 ## Presentation
-See [`docs/football_gnn_presentation.pptx`](docs/football_gnn_presentation.pptx) for the project slides.
+
+See [`docs/football_gnn_presentation.pptx`](docs/football_gnn_presentation.pptx) for the full project slides.
 
 ---
 
@@ -153,4 +156,4 @@ See [`docs/football_gnn_presentation.pptx`](docs/football_gnn_presentation.pptx)
 
 ---
 
-*Large Scale Data Science 2025/26 · Premier League + La Liga · GNN + teammate graph*
+*Data Science Methods for Large Scale Graphs · Johns Hopkins University · Master's in Data Science*
